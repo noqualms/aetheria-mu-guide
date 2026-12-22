@@ -24,8 +24,7 @@
 ## 🛡️ Classes Overview
 
 ### 1. Dark Knight (DK)
-![Dark Knight](images/d<img width="1728" height="2304" alt="Dark Knight" src="https://github.com/user-attachments/assets/24e0be4a-a281-4b33-9ada-3560f882b869" />
-k.jpg)
+<img width="1728" height="2304" alt="Dark Knight" src="https://github.com/user-attachments/assets/991739fb-5d15-4bb0-9a87-64bb57165d6a" />
 * **Role:** Close-range melee juggernaut / front-line tank.
 * **Aesthetic:** Massive blazing magma wings, heavy obsidian and molten-gold plate armor, wielding a massive flaming greatsword.
 * **Best for:** PvP front-lines, high survivability, aggressive physical DPS.
@@ -33,8 +32,7 @@ k.jpg)
 ---
 
 ### 2. Dark Wizard (DW)
-![Dark Wizard](images/dw.jpg)<img width="1728" height="2304" alt="Dark Wizard" src="https://github.com/user-attachments/assets/b78593e5-1fd8-454e-9314-279d95a73940" />
-
+<img width="1728" height="2304" alt="Dark Wizard" src="https://github.com/user-attachments/assets/21ffb9ed-3a38-46e3-843b-0f9f2155cd45" />
 * **Role:** Ranged AoE magic DPS / crowd-control sorcerer.
 * **Aesthetic:** Arcane purple-celestial feathered energy wings, hooded dark-violet battle robes, glowing staves, and swirling cosmic runes.
 * **Best for:** Rapid wave clear, PvE farming, large-scale AoE burst.
@@ -42,8 +40,7 @@ k.jpg)
 ---
 
 ### 3. Elf
-![Elf](images/elf.j<img width="1728" height="2304" alt="Elf" src="https://github.com/user-attachments/assets/85ffdfdc-eb0b-456b-b885-3b5bff6e9748" />
-pg)
+<img width="1728" height="2304" alt="Elf" src="https://github.com/user-attachments/assets/fd02a3ae-1983-422f-88b5-17a9b268e71f" />
 * **Role:** Ranged physical archer / support buffer.
 * **Aesthetic:** Translucent emerald-green fairy-and-butterfly wings, botanical gold-and-silver armor, magical energy bow.
 * **Best for:** High mobility, ranged sniping, party buffs, and healing.
@@ -51,8 +48,7 @@ pg)
 ---
 
 ### 4. Magic Gladiator (MG)
-![Magic Gladiator](ima<img width="1728" height="2304" alt="Magic Gladiator" src="https://github.com/user-attachments/assets/154dab88-ee70-436c-bde4-c596a5bbc48e" />
-ges/mg.jpg)
+<img width="1728" height="2304" alt="Magic Gladiator" src="https://github.com/user-attachments/assets/065d891e-5c05-466d-92c0-687506d76768" />
 * **Role:** Hybrid melee/spellsword dual-wielder.
 * **Aesthetic:** Sprawling multi-tiered golden & violet energy blade wings, dual enchanted swords crackling with elemental magic.
 * **Best for:** High-speed versatile combat, dual-elemental damage.
@@ -60,8 +56,7 @@ ges/mg.jpg)
 ---
 
 ### 5. Summoner (SUM)
-![Summoner](images/summo<img width="1728" height="2304" alt="Summoner" src="https://github.com/user-attachments/assets/f5c73c61-2315-4d1a-b9b4-cff65587b2a1" />
-ner.jpg)
+<img width="1728" height="2304" alt="Summoner" src="https://github.com/user-attachments/assets/ba73183c-bd9c-4438-b64e-5a9cabe69086" />
 * **Role:** Magic summoner / debuffer / spirit caster.
 * **Aesthetic:** Iridescent pastel green and gold celestial butterfly wings, arcane summoning circles, ethereal spirit familiars.
 * **Best for:** DoT curses, spirit-beast assist damage, utility.
@@ -69,8 +64,7 @@ ner.jpg)
 ---
 
 ### 6. Dark Lord (DL) — *NEW*
-![Dark Lord](images/dl.j<img width="1728" height="2304" alt="Dark Lord" src="https://github.com/user-attachments/assets/5f194f8e-8ae8-40a3-8e0d-728d3d1e829b" />
-pg)
+<img width="1728" height="2304" alt="Dark Lord" src="https://github.com/user-attachments/assets/70ee4b63-4b58-43cb-8850-3f214e00de21" />
 * **Role:** Close-range commander + pet army.
 * **Aesthetic:** Golden armored wings, dark crown, royal battle cloak, commanding a Dark Raven and Dark Horse.
 * **Best for:** Auto-cast party seals, pet-assisted damage, and tactical stun burst.
@@ -314,4 +308,4 @@ You can play and progress without topping up. Every new character starts with:
 ---
 
 ## 📝 Personal Notes & Custom Builds
-*Drop your screenshots and info here — I'll add your Dark Knight build, Miracle/Soul Gem setup, farming routes, and anything else you send!*<img width="1728" height="2304" alt="Dark Knight" src="https://github.com/user-attachments/assets/359b7a45-1346-498f-972a-718779bd6462" />
+*Drop your screenshots and info here — I'll add your Dark Knight build, Miracle/Soul Gem setup, farming routes, and anything else you send!*
