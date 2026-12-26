@@ -12,13 +12,13 @@
 2. [Start Strong (New Character & F2P Perks)](#-start-strong-new-character--f2p-perks)
 3. [Daily Checklist & Activity Chests](#-daily-checklist--activity-chests)
 4. [Leveling, Rebirth & Farming Maps](#-leveling-rebirth--farming-maps)
-5. [Zen, Shops & Trade Market](#-zen-shops--trade-market)
-6. [God of Guardian & Guardian Souls](#-god-of-guardian--guardian-souls)
-7. [Dark Lord Guide](#-dark-lord-guide)
-8. [Guardian Skins Guide](#-guardian-skins-guide)
-9. [Events & Timers (Siege War X Castle)](#-events--timers-siege-war-x-castle)
-10. [Personal Notes & Custom Builds](#-personal-notes--custom-builds)
-
+5. [Improve Your Set](#-improve-your-set)
+6. [Zen, Shops & Trade Market](#-zen-shops--trade-market)
+7. [God of Guardian & Guardian Souls](#-god-of-guardian--guardian-souls)
+8. [Dark Lord Guide](#-dark-lord-guide)
+9. [Guardian Skins Guide](#-guardian-skins-guide)
+10. [Events & Timers (Siege War X Castle)](#-events--timers-siege-war-x-castle)
+11. [Personal Notes & Custom Builds](#-personal-notes--custom-builds)
 ---
 
 ## 🛡️ Classes Overview
@@ -147,6 +147,40 @@ You can play and progress without topping up. Every new character starts with:
 
 ---
 
+## 🆙 Improve Your Set
+
+In this section, you can level up your gear, add bonus options, and apply other upgrades to your items.
+
+- **Enhance:** Level up your items up to **+20** to boost their base stats.
+
+<img width="1344" height="756" alt="Refine 1" src="https://github.com/user-attachments/assets/7e698aa4-48d6-4ba7-ab62-7680cd912fa0" />
+
+- **Option Enhance:** Add standard bonus options to your items.
+
+<img width="1344" height="756" alt="Refine 2" src="https://github.com/user-attachments/assets/75756d71-c6fe-42da-a12d-b39d50dc20b0" />
+
+
+- **Seed Enhance:** Add seed options to your gear. Keep in mind that each item has its own maximum level limit for the options it can receive.
+
+<img width="1344" height="756" alt="Refine 3" src="https://github.com/user-attachments/assets/85e4dccf-b8a4-4cf2-b9fc-5d2fa87b9384" />
+
+
+- **Enchant:** Roll additional random options for your items. Keep rolling and select the stats that best fit your character's build.
+
+<img width="1344" height="756" alt="Refine 4" src="https://github.com/user-attachments/assets/9a645ced-c11d-4dba-9c3c-496fdf84dae8" />
+
+
+- **Transfer:** Transfer all acquired options and upgrades from one item to another, as long as both items belong to the same class.
+
+<img width="1344" height="756" alt="Refine 5" src="https://github.com/user-attachments/assets/9bccbed7-d726-48a3-869c-5aabee0cd7d0" />
+
+
+- **Forge:** Add forged options to your armor pieces and weapons, which can be upgraded all the way to **100%** on each piece.
+
+<img width="1344" height="756" alt="Refine 6" src="https://github.com/user-attachments/assets/8d483b37-e307-47cc-bdc1-307461cbb140" />
+
+
+---
 ## 💰 Zen, Shops & Trade Market
 
 ### Tradeable Zen Is Rare
