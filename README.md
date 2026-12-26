@@ -3,7 +3,7 @@
 > **AETHERIA-HARABAS GUILD** • Official Discord Info + Custom Build & Farming Notes  
 > **Server Time:** PHT (UTC+8) • **Local Reference:** AEDT (UTC+11 — +3 hours)
 
-![Aetheria MU Classes](images/classes.png)
+<img width="2048" height="2048" alt="HARABAS GUILD LOGO" src="https://github.com/user-attachments/assets/aab35abb-bbf7-4b55-9d2c-08febf870d93" />
 
 ---
 
